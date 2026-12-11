@@ -1,0 +1,268 @@
+/* =========================================================
+   OUAGA GYM — STYLE GLOBAL (toutes les pages)
+   ========================================================= */
+
+/* ---------- Variables ---------- */
+:root{
+  --black:#000;
+  --white:#fff;
+  --grey:#8c8c8c;
+  --dark:#111;
+  --dark-2:#161616;
+  --line:rgba(255,255,255,.15);
+  --ease:cubic-bezier(.65,0,.35,1);
+  --font:'Archivo',sans-serif;
+}
+
+/* ---------- Base ---------- */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+.container{width:min(1360px,calc(100% - 48px));margin-inline:auto}
+body.menu-open{overflow:hidden}
+.section{padding:14vh 0}
+.section--border{border-top:1px solid var(--line)}
+
+/* ---------- Typographie ---------- */
+.title-xl,.title-lg,.title-md,.logo{font-stretch:125%;text-transform:uppercase;line-height:1.02;letter-spacing:.01em}
+.title-xl{font-size:clamp(2.4rem,6.5vw,6rem);font-weight:500}
+.title-lg{font-size:clamp(2rem,4.5vw,4rem);font-weight:500}
+.title-md{font-size:clamp(1.1rem,1.6vw,1.4rem);font-weight:600}
+.eyebrow{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.22em;color:var(--grey);margin-bottom:18px}
+.text{font-size:1rem;line-height:1.65;color:#cfcfcf;max-width:480px;margin:22px 0 34px}
+.line{display:block;overflow:hidden}
+.line>span{display:block}
+.center{text-align:center}
+.center .text{margin-inline:auto}
+
+/* ---------- Boutons (texte qui roule au survol) ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 30px;border:1px solid var(--white);font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;overflow:hidden;cursor:pointer;transition:color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--white);transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--ease)}
+.btn:hover{color:var(--black)}
+.btn:hover::before{transform:scaleY(1)}
+.btn--solid{background:var(--white);color:var(--black)}
+.btn--solid::before{background:var(--black)}
+.btn--solid:hover{color:var(--white)}
+.btn__roll{position:relative;z-index:1;display:flex;flex-direction:column;height:1.2em;line-height:1.2em;overflow:hidden}
+.btn__roll span{transition:transform .5s var(--ease)}
+.btn:hover .btn__roll span{transform:translateY(-100%)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.link-arrow{font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--white);padding-bottom:4px;transition:opacity .3s}
+.link-arrow:hover{opacity:.6}
+
+/* ---------- Header ---------- */
+.header{position:fixed;inset:0 0 auto 0;z-index:100;height:76px;display:flex;align-items:center;border-bottom:1px solid transparent;transition:transform .6s var(--ease),background .4s,border-color .4s}
+.header.is-scrolled{background:var(--black);border-color:var(--line)}
+.header.is-hidden{transform:translateY(-100%)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.1em}
+.nav ul{display:flex;gap:34px}
+.nav a{position:relative;font-size:.75rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--white);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav a:hover::after,.nav a.is-current::after{transform:scaleX(1);transform-origin:left}
+.header__actions{display:flex;gap:12px}
+.header__actions .btn{height:42px;padding:0 22px}
+.burger{display:none;width:32px;height:20px;position:relative;z-index:101}
+.burger span{position:absolute;left:0;width:100%;height:1.5px;background:var(--white);transition:transform .5s var(--ease),opacity .3s}
+.burger span:nth-child(1){top:0}
+.burger span:nth-child(2){top:9px}
+.burger span:nth-child(3){top:18px}
+.menu-open .burger span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+
+/* ---------- Menu mobile ---------- */
+.menu-mobile{position:fixed;inset:0;z-index:99;background:var(--black);padding:120px 24px 40px;display:flex;flex-direction:column;justify-content:space-between;transform:translateY(-100%);transition:transform .8s var(--ease)}
+.menu-open .menu-mobile{transform:none}
+.menu-mobile .big{display:block;font-stretch:125%;font-size:2.2rem;text-transform:uppercase;padding:10px 0;border-bottom:1px solid var(--line)}
+.menu-mobile .btns{display:grid;gap:12px}
+
+/* ---------- Hero accueil ---------- */
+.hero{position:relative;height:100svh;min-height:620px;display:flex;align-items:flex-end;overflow:hidden}
+.hero__media{position:absolute;inset:0;background:var(--dark)}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.15) 60%)}
+.hero__content{position:relative;padding-bottom:12vh}
+.hero__terms{display:block;margin-top:18px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);text-decoration:underline}
+
+/* ---------- Hero des pages intérieures ---------- */
+.page-hero{position:relative;height:75svh;min-height:520px;display:flex;align-items:flex-end;overflow:hidden}
+.page-hero__media{position:absolute;inset:0;background:var(--dark)}
+.page-hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.8),rgba(0,0,0,.2) 65%)}
+.page-hero__content{position:relative;padding-bottom:10vh}
+.page-hero .text{margin-bottom:0}
+
+/* ---------- Accroche ---------- */
+.statement{padding:20vh 0;text-align:center}
+.statement .title-xl{margin-bottom:28px}
+.statement p{font-stretch:125%;text-transform:uppercase;font-size:clamp(1rem,2vw,1.5rem);color:var(--grey);letter-spacing:.04em}
+
+/* ---------- Sections image + texte ---------- */
+.split{padding:14vh 0}
+.split__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
+.split__text{grid-column:1/6}
+.split__media{grid-column:7/13;position:relative}
+.split__large{aspect-ratio:4/5;overflow:hidden;background:var(--dark)}
+.split__small{position:absolute;width:42%;aspect-ratio:3/4;left:-28%;bottom:-12%;overflow:hidden;background:var(--dark);border:8px solid var(--black)}
+.split--reverse .split__text{grid-column:8/13;order:2}
+.split--reverse .split__media{grid-column:1/7;order:1}
+.split--reverse .split__small{left:auto;right:-28%}
+
+/* ---------- Nous trouver (carte) ---------- */
+.location__grid{display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:stretch}
+.details{margin:10px 0 40px;border-top:1px solid var(--line)}
+.details li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.details span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);padding-top:3px}
+.details p{line-height:1.6}
+.location__map{min-height:600px;border:1px solid var(--line)}
+#map{width:100%;height:100%;min-height:600px;background:var(--dark)}
+.marker{position:relative;display:block;width:20px;height:20px;border-radius:50%;background:var(--white)}
+.marker::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--white);animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--black)!important;color:var(--white)!important;border-radius:0!important;border:1px solid var(--line)}
+.leaflet-popup-content{margin:16px 20px!important;font-family:var(--font)}
+.popup h4{font-stretch:125%;text-transform:uppercase;margin-bottom:4px}
+.popup p{color:#bbb;margin:0!important}
+.leaflet-control-zoom a{background:var(--black)!important;color:var(--white)!important;border-color:var(--line)!important}
+
+/* ---------- Carrousel des cours ---------- */
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.head-row .text{margin:18px 0 0}
+.arrows{display:flex;gap:10px}
+.arrow{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:background .4s,color .4s}
+.arrow:hover{background:var(--white);color:var(--black)}
+.carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(24px,calc((100vw - 1360px)/2));cursor:grab}
+.carousel::-webkit-scrollbar{display:none}
+.carousel.is-dragging{cursor:grabbing;scroll-snap-type:none}
+.class-card{flex:0 0 clamp(230px,24vw,330px);scroll-snap-align:start;user-select:none;display:block}
+.class-card__img{aspect-ratio:3/4;overflow:hidden;background:var(--dark)}
+.class-card__img img{transition:transform 1.2s var(--ease);pointer-events:none}
+.class-card:hover .class-card__img img{transform:scale(1.07)}
+.class-card h3{margin-top:16px;font-size:.85rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.class-card p{margin-top:8px;font-size:.9rem;line-height:1.55;color:var(--grey)}
+
+/* ---------- Grilles de cartes (cours, expériences) ---------- */
+.cards-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 16px}
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.exp-card__img{aspect-ratio:4/5;overflow:hidden;background:var(--dark);margin-bottom:24px}
+.exp-card__img img{transition:transform 1.2s var(--ease)}
+.exp-card:hover .exp-card__img img{transform:scale(1.06)}
+.exp-card .text{margin:14px 0 22px;font-size:.95rem}
+
+/* ---------- Abonnements ---------- */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.plan{display:flex;flex-direction:column;padding:44px 36px;border:1px solid var(--line);transition:border-color .4s}
+.plan:hover{border-color:var(--white)}
+.plan--featured{background:var(--white);color:var(--black)}
+.plan--featured .eyebrow,.plan--featured .plan__period{color:#555}
+.plan--featured li{border-color:rgba(0,0,0,.12)}
+.plan__price{font-stretch:125%;font-size:clamp(2.2rem,3.5vw,3rem);font-weight:500;margin:24px 0 4px}
+.plan__period{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
+.plan ul{margin:32px 0 40px;flex:1}
+.plan li{padding:14px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.plan li::before{content:"— ";color:var(--grey)}
+.plan .btn{width:100%}
+.plan--featured .btn{background:var(--black);color:var(--white);border-color:var(--black)}
+.plan--featured .btn::before{background:var(--white)}
+.plan--featured .btn:hover{color:var(--black)}
+
+/* ---------- FAQ (accordéon) ---------- */
+.faq{max-width:900px;margin-inline:auto;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;cursor:pointer;font-stretch:125%;text-transform:uppercase;font-size:1rem;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;font-weight:300;transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 26px;color:#cfcfcf;line-height:1.7;max-width:720px}
+
+/* ---------- Planning des cours ---------- */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.tab{height:44px;padding:0 22px;border:1px solid var(--line);font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:all .4s var(--ease)}
+.tab:hover{border-color:var(--white)}
+.tab.is-active{background:var(--white);color:var(--black);border-color:var(--white)}
+.schedule{border-top:1px solid var(--line)}
+.schedule__day{display:none}
+.schedule__day.is-active{display:block}
+.schedule__row{display:grid;grid-template-columns:140px 2fr 1.5fr 1fr;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);transition:background .3s}
+.schedule__row:hover{background:var(--dark-2)}
+.schedule__time{font-stretch:125%;font-size:1.1rem}
+.schedule__name{font-stretch:125%;text-transform:uppercase;font-weight:600}
+.schedule__coach,.schedule__duration{color:var(--grey);font-size:.9rem}
+
+/* ---------- Étapes (coaching) ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{padding:40px 32px;border:1px solid var(--line)}
+.step__num{font-stretch:125%;font-size:3rem;font-weight:300;color:var(--grey);margin-bottom:28px;display:block}
+.step .text{margin:14px 0 0;font-size:.95rem}
+
+/* ---------- Galerie (la salle) ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:16px}
+.gallery__item{overflow:hidden;background:var(--dark)}
+.gallery__item img{transition:transform 1.2s var(--ease)}
+.gallery__item:hover img{transform:scale(1.06)}
+.gallery__item--big{grid-column:span 2;grid-row:span 2}
+.gallery__item--wide{grid-column:span 2}
+
+/* ---------- Contact (formulaire) ---------- */
+.contact__grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
+.field{display:flex;flex-direction:column;gap:10px}
+.field--full{grid-column:1/-1}
+.field label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
+.field input,.field select,.field textarea{background:transparent;border:0;border-bottom:1px solid var(--line);padding:12px 0;font-size:1rem;outline:none;transition:border-color .3s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--white)}
+.field select option{background:var(--black)}
+.field textarea{resize:vertical;min-height:120px}
+
+/* ---------- Bande vidéo ---------- */
+.video-band{position:relative;height:95vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.video-band video{position:absolute;inset:0}
+.video-band::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.video-band .title-xl{position:relative;z-index:1}
+
+/* ---------- Bandeau d'appel à l'action ---------- */
+.cta-band{padding:18vh 0;text-align:center;border-top:1px solid var(--line)}
+.cta-band .title-xl{margin-bottom:40px}
+.cta-band .btns{justify-content:center}
+
+/* ---------- Footer ---------- */
+.footer{padding:12vh 0 40px;border-top:1px solid var(--line)}
+.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:80px}
+.footer h4{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:22px;font-weight:500}
+.footer li{margin-bottom:12px}
+.footer li a{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;transition:color .3s}
+.footer li a:hover{color:var(--grey)}
+.footer__bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:30px;border-top:1px solid var(--line);font-size:.75rem;color:var(--grey);letter-spacing:.08em}
+
+/* ---------- Responsive : tablette ---------- */
+@media (max-width:1024px){
+  .nav,.header__actions .btn--outline{display:none}
+  .burger{display:block}
+  .split__text,.split--reverse .split__text{grid-column:1/-1;order:1}
+  .split__media,.split--reverse .split__media{grid-column:1/-1;order:2;margin:40px 0 60px}
+  .split__small{left:auto!important;right:0!important;bottom:-60px;width:45%}
+  .location__grid,.contact__grid{grid-template-columns:1fr;gap:40px}
+  .location__map,#map{min-height:420px}
+  .exp-grid,.plans,.steps{grid-template-columns:1fr}
+  .cards-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+  .schedule__row{grid-template-columns:100px 1fr;gap:6px 20px}
+  .schedule__coach,.schedule__duration{grid-column:2}
+  .footer__grid{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- Responsive : mobile ---------- */
+@media (max-width:600px){
+  .header__actions{display:none}
+  .form{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .gallery__item--big,.gallery__item--wide{grid-column:span 1;grid-row:span 1}
+  .footer__grid{grid-template-columns:1fr}
+}
+/* ---------- Carte Google Maps intégrée ---------- */
+.location__map{position:relative}
+.location__map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}

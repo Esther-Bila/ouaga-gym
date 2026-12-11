@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cours collectifs — Ouaga Gym</title>
+  <meta name="description" content="Cycling, HIIT, boxe, yoga, pilates : tous les cours collectifs Ouaga Gym et le planning de la semaine.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Ouaga Gym</a>
+      <nav class="nav">
+        <ul>
+          <li><a href="la-salle.html">La salle</a></li>
+          <li><a href="abonnements.html">Abonnements</a></li>
+          <li><a href="cours.html">Cours</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--outline">Visiter la salle</a>
+        <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MENU MOBILE ===================== -->
+  <div class="menu-mobile">
+    <div>
+      <a class="big" href="la-salle.html">La salle</a>
+      <a class="big" href="abonnements.html">Abonnements</a>
+      <a class="big" href="cours.html">Cours</a>
+      <a class="big" href="coaching.html">Coaching</a>
+      <a class="big" href="contact.html">Contact</a>
+    </div>
+    <div class="btns">
+      <a href="contact.html" class="btn">Visiter la salle</a>
+      <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="page-hero">
+      <div class="page-hero__media">
+        <img src="assets/images/cours-hero.jpg" alt="">
+      </div>
+      <div class="container page-hero__content">
+        <span class="eyebrow">Cours collectifs</span>
+        <h1 class="title-xl">Des cours<br>illimités</h1>
+        <p class="text">Plus de 40 cours par semaine, tous inclus dans ton abonnement. Choisis ta discipline, on s'occupe de l'énergie.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 2. LES DISCIPLINES ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="head-row">
+          <div data-reveal>
+            <span class="eyebrow">Nos disciplines</span>
+            <h2 class="title-lg split-lines">
+              <span class="line"><span>Trouve ton cours</span></span>
+            </h2>
+            <p class="text">Cardio, force, souplesse ou combat : il y a un cours pour chaque objectif et chaque niveau.</p>
+          </div>
+          <a href="#planning" class="btn" data-reveal>Voir le planning</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-1.jpg" alt="Cycling"></div>
+            <h3>Cycling</h3>
+            <p>45 min de vélo en musique, entre sprints et montées. Cardio intense, bonne humeur garantie.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-2.jpg" alt="Power Yoga"></div>
+            <h3>Power Yoga</h3>
+            <p>Un yoga dynamique qui renforce, assouplit et apaise. Accessible à tous les niveaux.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-3.jpg" alt="HIIT"></div>
+            <h3>HIIT</h3>
+            <p>Des efforts courts et très intenses pour brûler un maximum de calories en peu de temps.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-4.jpg" alt="Pilates au sol"></div>
+            <h3>Pilates au sol</h3>
+            <p>Gainage profond, posture et contrôle du mouvement. Idéal pour le dos.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-5.jpg" alt="Abdos et Core"></div>
+            <h3>Abdos &amp; Core</h3>
+            <p>30 min ciblées sur la sangle abdominale. Court, efficace, redoutable.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-6.jpg" alt="Boxe"></div>
+            <h3>Boxe</h3>
+            <p>Technique, sac de frappe et cardio. Défoule-toi en apprenant les bons gestes.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-7.jpg" alt="Cardio Danse"></div>
+            <h3>Cardio Danse</h3>
+            <p>Afrobeat, coupé-décalé, dancehall : on transpire en dansant, sans s'en rendre compte.</p>
+          </article>
+          <article class="class-card" data-reveal>
+            <div class="class-card__img"><img src="assets/images/cours-8.jpg" alt="Force et Muscu"></div>
+            <h3>Force &amp; Muscu</h3>
+            <p>Barres, haltères et kettlebells, encadrés par un coach. Pour devenir plus fort, en sécurité.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. PLANNING ===================== -->
+    <section class="section section--border" id="planning">
+      <div class="container">
+        <div data-reveal style="margin-bottom:48px">
+          <span class="eyebrow">Planning</span>
+          <h2 class="title-lg split-lines">
+            <span class="line"><span>Ta semaine</span></span>
+          </h2>
+          <p class="text">Réserve ta place à l'accueil ou sur WhatsApp. Arrive 10 minutes avant le début du cours.</p>
+        </div>
+
+        <!-- Onglets des jours -->
+        <div class="tabs" data-reveal>
+          <button class="tab is-active" data-day="lun">Lundi</button>
+          <button class="tab" data-day="mar">Mardi</button>
+          <button class="tab" data-day="mer">Mercredi</button>
+          <button class="tab" data-day="jeu">Jeudi</button>
+          <button class="tab" data-day="ven">Vendredi</button>
+          <button class="tab" data-day="sam">Samedi</button>
+          <button class="tab" data-day="dim">Dimanche</button>
+        </div>
+
+        <div class="schedule" data-reveal>
+
+          <!-- Lundi -->
+          <div class="schedule__day is-active" data-day="lun">
+            <div class="schedule__row"><span class="schedule__time">06:00</span><span class="schedule__name">HIIT</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">12:30</span><span class="schedule__name">Abdos &amp; Core</span><span class="schedule__coach">Coach Salif</span><span class="schedule__duration">30 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">18:00</span><span class="schedule__name">Cycling</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">19:00</span><span class="schedule__name">Power Yoga</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">60 min</span></div>
+          </div>
+
+          <!-- Mardi -->
+          <div class="schedule__day" data-day="mar">
+            <div class="schedule__row"><span class="schedule__time">06:00</span><span class="schedule__name">Force &amp; Muscu</span><span class="schedule__coach">Coach Salif</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">12:30</span><span class="schedule__name">Pilates au sol</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">18:00</span><span class="schedule__name">Boxe</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">19:15</span><span class="schedule__name">Cardio Danse</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+          </div>
+
+          <!-- Mercredi -->
+          <div class="schedule__day" data-day="mer">
+            <div class="schedule__row"><span class="schedule__time">06:00</span><span class="schedule__name">Cycling</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">12:30</span><span class="schedule__name">HIIT</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">18:00</span><span class="schedule__name">Force &amp; Muscu</span><span class="schedule__coach">Coach Salif</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">19:15</span><span class="schedule__name">Pilates au sol</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">45 min</span></div>
+          </div>
+
+          <!-- Jeudi -->
+          <div class="schedule__day" data-day="jeu">
+            <div class="schedule__row"><span class="schedule__time">06:00</span><span class="schedule__name">Boxe</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">12:30</span><span class="schedule__name">Abdos &amp; Core</span><span class="schedule__coach">Coach Salif</span><span class="schedule__duration">30 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">18:00</span><span class="schedule__name">Power Yoga</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">19:15</span><span class="schedule__name">HIIT</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+          </div>
+
+          <!-- Vendredi -->
+          <div class="schedule__day" data-day="ven">
+            <div class="schedule__row"><span class="schedule__time">06:00</span><span class="schedule__name">Cycling</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">12:30</span><span class="schedule__name">Pilates au sol</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">18:00</span><span class="schedule__name">Cardio Danse</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">19:00</span><span class="schedule__name">Force &amp; Muscu</span><span class="schedule__coach">Coach Salif</span><span class="schedule__duration">60 min</span></div>
+          </div>
+
+          <!-- Samedi -->
+          <div class="schedule__day" data-day="sam">
+            <div class="schedule__row"><span class="schedule__time">08:00</span><span class="schedule__name">HIIT</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">09:30</span><span class="schedule__name">Boxe</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">11:00</span><span class="schedule__name">Power Yoga</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">60 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">17:00</span><span class="schedule__name">Cardio Danse</span><span class="schedule__coach">Coach Awa</span><span class="schedule__duration">45 min</span></div>
+          </div>
+
+          <!-- Dimanche -->
+          <div class="schedule__day" data-day="dim">
+            <div class="schedule__row"><span class="schedule__time">08:00</span><span class="schedule__name">Cycling</span><span class="schedule__coach">Coach Ibrahim</span><span class="schedule__duration">45 min</span></div>
+            <div class="schedule__row"><span class="schedule__time">10:00</span><span class="schedule__name">Pilates au sol</span><span class="schedule__coach">Coach Mariam</span><span class="schedule__duration">45 min</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. APPEL FINAL ===================== -->
+    <section class="cta-band">
+      <div class="container">
+        <h2 class="title-xl split-lines">
+          <span class="line"><span>Ton premier cours</span></span>
+          <span class="line"><span>est offert.</span></span>
+        </h2>
+        <div class="btns" data-reveal>
+          <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je voudrais réserver mon premier cours offert.">Réserver mon cours</a>
+          <a href="abonnements.html" class="btn">Voir les abonnements</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">Ouaga Gym</a>
+          <p class="text">Salle de sport premium à Ouagadougou.</p>
+          <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+        </div>
+        <div>
+          <h4>Explorer</h4>
+          <ul>
+            <li><a href="la-salle.html">La salle</a></li>
+            <li><a href="abonnements.html">Abonnements</a></li>
+            <li><a href="cours.html">Cours</a></li>
+            <li><a href="coaching.html">Coaching</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ouaga Gym</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Abonnement entreprise</a></li>
+            <li><a href="contact.html">Recrutement</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Réseaux</h4>
+          <ul>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">Facebook</a></li>
+            <li><a href="#" target="_blank">TikTok</a></li>
+            <li><a href="#" data-whatsapp="Bonjour Ouaga Gym !">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Ouaga Gym. Tous droits réservés.</span>
+        <span>Mentions légales · Confidentialité · CGV</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP : animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Notre script -->
+  <script src="js/main.js"></script>
+</body>
+</html>

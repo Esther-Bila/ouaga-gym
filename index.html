@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ouaga Gym — Salle de sport premium à Ouagadougou</title>
+  <meta name="description" content="Ouaga Gym : salle de sport premium à Ouagadougou. Cours collectifs, coaching personnel et abonnements tout inclus.">
+
+  <!-- Google Fonts : police Archivo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+
+  <!-- Leaflet : style de la carte -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Notre style -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Ouaga Gym</a>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="la-salle.html">La salle</a></li>
+          <li><a href="abonnements.html">Abonnements</a></li>
+          <li><a href="cours.html">Cours</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--outline">Visiter la salle</a>
+        <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MENU MOBILE ===================== -->
+  <div class="menu-mobile">
+    <div>
+      <a class="big" href="la-salle.html">La salle</a>
+      <a class="big" href="abonnements.html">Abonnements</a>
+      <a class="big" href="cours.html">Cours</a>
+      <a class="big" href="coaching.html">Coaching</a>
+      <a class="big" href="contact.html">Contact</a>
+    </div>
+    <div class="btns">
+      <a href="contact.html" class="btn">Visiter la salle</a>
+      <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===================== 1. HERO (offre du moment) ===================== -->
+    <section class="hero">
+      <div class="hero__media">
+        <video autoplay muted loop playsinline poster="assets/images/hero.jpg">
+          <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="container hero__content">
+        <span class="eyebrow">Offre de lancement</span>
+        <h1 class="title-xl">Décembre<br>à Ouaga Gym</h1>
+        <p class="text">Inscris-toi ce mois-ci : les frais d'inscription sont offerts. Offre valable jusqu'au 31 décembre.</p>
+        <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je veux profiter de l'offre de décembre.">J'en profite</a>
+        <a href="contact.html" class="hero__terms">Conditions de l'offre</a>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ACCROCHE ===================== -->
+    <section class="statement">
+      <div class="container">
+        <h2 class="title-xl split-lines">
+          <span class="line"><span>Ici, on ne fait</span></span>
+          <span class="line"><span>pas que transpirer.</span></span>
+        </h2>
+        <p data-reveal>On se dépasse. Chaque jour.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 3. NOUS TROUVER (carte) ===================== -->
+    <section class="section section--border" id="localisation">
+      <div class="container location__grid">
+        <div data-reveal>
+          <span class="eyebrow">Nous trouver</span>
+          <h2 class="title-lg">Au cœur de<br>Ouagadougou</h2>
+          <p class="text">Un espace pensé dans les moindres détails, facile d'accès, avec parking sécurisé.</p>
+
+          <ul class="details">
+            <li><span>Adresse</span><p id="adresse"></p></li>
+            <li><span>Horaires</span><p id="horaires"></p></li>
+            <li><span>Téléphone</span><p id="telephone"></p></li>
+          </ul>
+
+          <div class="btns">
+            <a href="#" class="btn btn--solid" id="itineraire" target="_blank">Itinéraire</a>
+            <a href="la-salle.html" class="btn">Découvrir la salle</a>
+          </div>
+        </div>
+
+        <div class="location__map" data-reveal>
+          <iframe
+  src="https://www.google.com/maps?q=12.311546245787227,-1.4997495994271892&z=16&output=embed"
+  title="Localisation de Ouaga Gym"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. ABONNEMENT ===================== -->
+    <section class="split split--reverse section--border">
+      <div class="container split__grid">
+        <div class="split__text" data-reveal>
+          <span class="eyebrow">Abonnement</span>
+          <h2 class="title-lg">Un abonnement.<br>Tout inclus.</h2>
+          <p class="text">Accès illimité à la salle, à tous les cours collectifs et un bilan offert avec un coach dès ton arrivée. Sans surprise.</p>
+          <a href="abonnements.html" class="btn">Voir les abonnements</a>
+        </div>
+        <div class="split__media">
+          <div class="split__large reveal-img"><img src="assets/images/abonnement-large.jpg" alt="Espace musculation Ouaga Gym"></div>
+          <div class="split__small reveal-img parallax"><img src="assets/images/abonnement-small.jpg" alt="Membre à l'entraînement"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. COURS (carrousel) ===================== -->
+    <section class="section section--border">
+      <div class="container head-row">
+        <div data-reveal>
+          <span class="eyebrow">Cours collectifs</span>
+          <h2 class="title-lg">Des cours<br>illimités</h2>
+          <p class="text">Du cycling à la boxe, tous les cours sont inclus dans ton abonnement. Choisis, réserve, viens.</p>
+        </div>
+        <div class="arrows">
+          <button class="arrow" id="prev" aria-label="Précédent">←</button>
+          <button class="arrow" id="next" aria-label="Suivant">→</button>
+        </div>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-1.jpg" alt="Cycling"></div><h3>Cycling</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-2.jpg" alt="Power Yoga"></div><h3>Power Yoga</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-3.jpg" alt="HIIT"></div><h3>HIIT</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-4.jpg" alt="Pilates au sol"></div><h3>Pilates au sol</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-5.jpg" alt="Abdos et Core"></div><h3>Abdos &amp; Core</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-6.jpg" alt="Boxe"></div><h3>Boxe</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-7.jpg" alt="Cardio Danse"></div><h3>Cardio Danse</h3></a>
+        <a href="cours.html" class="class-card"><div class="class-card__img"><img src="assets/images/cours-8.jpg" alt="Force et Muscu"></div><h3>Force &amp; Muscu</h3></a>
+      </div>
+    </section>
+
+    <!-- ===================== 6. ALLER PLUS LOIN ===================== -->
+    <section class="section section--border">
+      <div class="container">
+        <h2 class="title-lg split-lines" style="margin-bottom:56px">
+          <span class="line"><span>Aller plus loin</span></span>
+        </h2>
+
+        <div class="exp-grid">
+          <article class="exp-card" data-reveal>
+            <div class="exp-card__img"><img src="assets/images/coaching.jpg" alt="Coaching personnel"></div>
+            <span class="eyebrow">Coaching personnel</span>
+            <h3 class="title-md">Un coach rien que pour toi</h3>
+            <p class="text">Un programme sur mesure, adapté à ton corps et à tes objectifs. Ta première séance est offerte.</p>
+            <a href="coaching.html" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="exp-card" data-reveal>
+            <div class="exp-card__img"><img src="assets/images/pilates.jpg" alt="Studio Pilates"></div>
+            <span class="eyebrow">Studio Pilates</span>
+            <h3 class="title-md">Renforce, étire, sculpte</h3>
+            <p class="text">Des séances avec instructeur certifié pour gagner en force, en souplesse et en posture.</p>
+            <a href="cours.html" class="link-arrow">En savoir plus</a>
+          </article>
+
+          <article class="exp-card" data-reveal>
+            <div class="exp-card__img"><img src="assets/images/boxe.jpg" alt="Ring de boxe"></div>
+            <span class="eyebrow">Ring de boxe</span>
+            <h3 class="title-md">Frappe plus fort</h3>
+            <p class="text">Technique, cardio et mental : apprends la boxe avec nos coachs, quel que soit ton niveau.</p>
+            <a href="cours.html" class="link-arrow">En savoir plus</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. BANDE VIDÉO ===================== -->
+    <section class="video-band">
+      <video autoplay muted loop playsinline poster="assets/images/video-band.jpg">
+        <source src="assets/videos/ouaga-gym.mp4" type="video/mp4">
+      </video>
+      <h2 class="title-xl split-lines">
+        <span class="line"><span>Ton énergie.</span></span>
+        <span class="line"><span>Notre terrain.</span></span>
+      </h2>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">Ouaga Gym</a>
+          <p class="text">Salle de sport premium à Ouagadougou.</p>
+          <a href="#" class="btn btn--solid" data-whatsapp="Bonjour, je souhaite m'inscrire à Ouaga Gym.">Rejoindre</a>
+        </div>
+        <div>
+          <h4>Explorer</h4>
+          <ul>
+            <li><a href="la-salle.html">La salle</a></li>
+            <li><a href="abonnements.html">Abonnements</a></li>
+            <li><a href="cours.html">Cours</a></li>
+            <li><a href="coaching.html">Coaching</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ouaga Gym</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Abonnement entreprise</a></li>
+            <li><a href="contact.html">Recrutement</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Réseaux</h4>
+          <ul>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">Facebook</a></li>
+            <li><a href="#" target="_blank">TikTok</a></li>
+            <li><a href="#" data-whatsapp="Bonjour Ouaga Gym !">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Ouaga Gym. Tous droits réservés.</span>
+        <span>Mentions légales · Confidentialité · CGV</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP : animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Leaflet : carte -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Notre script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
